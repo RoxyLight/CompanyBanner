@@ -83,7 +83,7 @@ public class CompanyBannerApp {
 
         private void loadLogo() {
             try {
-                // Положите logo.png в src/app/ (в один пакет с этим классом)
+                // logo.png в src/app/ (в одном пакете с этим классом)
                 URL url = getClass().getResource("/app/logo.png");
                 if (url != null) {
                     logo = ImageIO.read(url);
@@ -159,16 +159,6 @@ public class CompanyBannerApp {
             int imgW = (int) (logo.getWidth() * scale);
             int imgH = (int) (logo.getHeight() * scale);
             g2.drawImage(logo, (int) x, (int) y, imgW, imgH, null);
-
-            // Немного визуальных хвостов для эффекта движения
-//            g2.setColor(new Color(255, 255, 255, 40));
-//            for (int i = 1; i <= 6; i++) {
-//                int dx = (int) (x - i * 12 * Math.signum(vx));
-//                int dy = (int) (y - i * 12 * Math.signum(vy));
-//                g2.fillOval(dx + imgW / 2 - 6, dy + imgH / 2 - 6, 12, 12);
-//            }
-//
-//            g2.dispose();
         }
     }
 }
